@@ -29,28 +29,6 @@ The project is built using a professional Python data science stack, ensuring ef
 
 ---
 
-## 🖼️ Screenshots
-
-Below are the visual outputs from the project stages:
-
-### 1. Species Overview
-![Iris Species Comparison](image_f264a4.jpg)
-*Visualizing the physical differences between the three Iris species.*
-
-### 2. Feature Distribution
-![Feature Analysis](image_f26466.png)
-*A statistical breakdown of sepal and petal lengths and widths.*
-
-### 3. Classification Boundaries
-![Decision Boundaries](image_f2642a.png)
-*Visualizing how the model separates the different classes in the feature space.*
-
-### 4. Performance Metrics & Error Analysis
-![Model Results](image_f26163.png)
-*Final accuracy report and visualization of the specific data points that were misclassified.*
-
----
-
 ## 🏁 Conclusion
 
 This project illustrates the effectiveness of linear models on structured biological datasets. Through careful feature visualization and model tuning, the system successfully identifies subtle physical markers that distinguish closely related plant species.
